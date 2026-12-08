@@ -1,0 +1,1 @@
+Batch commit verification file for run mcp-check-20261208-194600.
